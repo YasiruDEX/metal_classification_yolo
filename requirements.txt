@@ -1,0 +1,7 @@
+ultralytics==8.3.229
+torch>=1.8.0
+torchvision
+opencv-python
+matplotlib
+numpy<2
+polars

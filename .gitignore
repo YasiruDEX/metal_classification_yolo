@@ -1,0 +1,25 @@
+# Ignore dataset (large) - you can include it explicitly or use Git LFS
+/dataset/
+
+# YOLO training artifacts
+yolo_dataset/images/
+yolo_dataset/labels/
+
+# Runs (weights and logs)
+runs/
+
+# Weights and models
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
